@@ -1,0 +1,18 @@
+# IDE & System
+.idea/
+.vscode/
+.DS_Store
+*.log
+
+# Backend (Python/FastAPI)
+__pycache__/
+*.py[cod]
+.env
+venv/
+env/
+
+# Frontend (Flutter)
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies

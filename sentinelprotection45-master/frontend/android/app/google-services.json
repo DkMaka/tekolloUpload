@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "606158792435",
+    "project_id": "physentry",
+    "storage_bucket": "physentry.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:606158792435:android:a7cdb80545525f9c9ef986",
+        "android_client_info": {
+          "package_name": "com.example.sentinel_prime_final"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "606158792435-k3bugts9vu4fhrvjepsmrm11acsljq62.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.sentinel_prime_final",
+            "certificate_hash": "7c5d13d83932ad99a0d53d0f032cd1ee8889c363"
+          }
+        },
+        {
+          "client_id": "606158792435-6m2b98tle1cn7ll2o4vjs625fn9a0tlo.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAx74i-cJizg0GX_5dy5SlWkK0VypHW9V4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "606158792435-6m2b98tle1cn7ll2o4vjs625fn9a0tlo.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
